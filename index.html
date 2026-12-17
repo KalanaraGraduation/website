@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="id"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <title>Kalanara Graduation</title>
 <meta name="description" content="Kalanara Graduation: vendor foto wisuda dengan paket Solo dan Group. Booking mudah lewat WhatsApp.">
 <link rel="icon" type="image/png" href="kalanara-favicon.png">
@@ -409,6 +409,18 @@ body .swrow #fam button{font-size:1.8rem}
 body .swrow #sub{flex:none}
 body .swrow #sub button{padding:7px 14px;font-size:.76rem}
 }
+
+html,body{touch-action:pan-x pan-y}
+body .hv .tp{position:absolute;left:0;right:0;top:var(--ph);transform:translateY(-100%);z-index:3;display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin:0;padding:64px 80px 18px var(--pad);border:0;background:linear-gradient(transparent,rgba(0,0,0,.65));pointer-events:none}
+body .hv .tp::before{content:"";width:40px;height:2px;background:#fff;margin-bottom:8px}
+body .hv .tp .eb,body .hv .tp .eb2{color:#fff;margin:0;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+body .hv .ov{padding-top:32px}
+body .hv .ix{top:var(--ph);bottom:auto;right:18px;transform:translateY(-100%);margin-top:-14px;flex-direction:column;align-items:flex-end;gap:4px;height:auto;z-index:4}
+body .hv .ix::before{display:none}
+body .hv .ix button{display:flex;align-items:center;justify-content:flex-end;padding:4px 0}
+body .hv .ix button.on::before{content:"";width:22px;height:2px;margin-right:8px;background:#fff}
+body .swrow{min-height:78px}
+body .swrow .seg.sub:has(>button:only-of-type){display:flex;visibility:hidden}
 </style></head>
 <body><div id="ld" aria-hidden="true"><img class="ldl" src="img/logo.png" alt=""><span class="lb" aria-hidden="true"><i></i></span></div>
 <script>(function(){var L=document.getElementById("ld");if(!L)return;var rm=matchMedia("(prefers-reduced-motion:reduce)").matches,t0=performance.now(),mn=rm?400:1500,ok=document.readyState==="complete";addEventListener("load",function(){ok=true});
@@ -546,4 +558,4 @@ addEventListener("hashchange",route);route();
 $("mb").onclick=()=>{const o=document.querySelector(".hd").classList.toggle("open");$("mb").setAttribute("aria-expanded",String(o))};document.addEventListener("click",e=>{if(!e.target.closest(".hd"))document.querySelector(".hd").classList.remove("open")});
 up();
 if(innerWidth<821)Q(".dg details").forEach((d,i)=>{if(i)d.removeAttribute("open")});
-</script></body></html>
+</script><script>["gesturestart","dblclick"].forEach(t=>document.addEventListener(t,e=>e.preventDefault(),{passive:false}))</script></body></html>
